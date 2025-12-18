@@ -1,3 +1,3 @@
-Il 2025 in parole:
+Pagine del 2025:
 
-[Flusso](https://it.wikipedia.org/wiki/Flusso_(psicologia))
+[Flusso (psicologia)](https://it.wikipedia.org/wiki/Flusso_(psicologia))
