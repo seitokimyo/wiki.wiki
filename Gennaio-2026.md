@@ -8,6 +8,7 @@
 Il viaggio a Creta, in particolare a [Heraklion](https://it.wikipedia.org/wiki/Candia), è stato uno dei poli del mese.
 
 La visita al [Museo Archeologico di Heraklion](https://it.wikipedia.org/wiki/Museo_archeologico_di_Candia) ha riattivato un patrimonio studiato fin dall’infanzia: la civiltà minoica e micenea, i suoi affreschi, gli oggetti rituali, l’idea di una cultura avanzata e insieme enigmatica. Più che una scoperta, un ritorno carico di nuovi significati.
+![museo](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Knossos_Bull-Leaping_Fresco.jpg/800px-Knossos_Bull-Leaping_Fresco.jpg)
 
 Accanto all’archeologia, la [cucina greca](https://it.wikipedia.org/wiki/Cucina_greca) è stata una conferma e una variazione: yogurt, pesce, carne, insalate. Una matrice mediterranea molto vicina a quella sarda, ma con una speziatura diversa, forse anche come eco dei passaggi storici arabi sull’isola. Moussaka, dolci, semplicità apparente e stratificazioni profonde.
 
