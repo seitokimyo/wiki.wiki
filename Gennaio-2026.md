@@ -5,7 +5,7 @@
 
 ---
 
-## Viaggio: Creta (per lavoro)
+## Viaggio: Creta
 
 Il viaggio a Creta, in particolare a Heraklion, ha funzionato come uno dei poli del mese.
 
