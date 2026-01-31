@@ -11,6 +11,7 @@ La visita al [Museo Archeologico di Heraklion](https://it.wikipedia.org/wiki/Mus
 ![museo](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Knossos_Bull-Leaping_Fresco.jpg/800px-Knossos_Bull-Leaping_Fresco.jpg)
 
 Accanto all’archeologia, la [cucina greca](https://it.wikipedia.org/wiki/Cucina_greca) è stata una conferma e una variazione: yogurt, pesce, carne, insalate. Una matrice mediterranea molto vicina a quella sarda, ma con una speziatura diversa, forse anche come eco dei passaggi storici arabi sull’isola. Moussaka, dolci, semplicità apparente e stratificazioni profonde.
+
 ![cucina](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CF%81%CE%B9%CF%83%CF%84%CF%8C_2124.jpg/250px-%CE%91%CE%BD%CF%84%CE%B9%CE%BA%CF%81%CE%B9%CF%83%CF%84%CF%8C_2124.jpg)
 
 > [!NOTE]
