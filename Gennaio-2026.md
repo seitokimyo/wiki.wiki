@@ -11,7 +11,8 @@ La visita al [Museo Archeologico di Heraklion](https://it.wikipedia.org/wiki/Mus
 
 Accanto all’archeologia, la [cucina greca](https://it.wikipedia.org/wiki/Cucina_greca) è stata una conferma e una variazione: yogurt, pesce, carne, insalate. Una matrice mediterranea molto vicina a quella sarda, ma con una speziatura diversa, forse anche come eco dei passaggi storici arabi sull’isola. Moussaka, dolci, semplicità apparente e stratificazioni profonde.
 
-Il viaggio ha riacceso anche il tema del rapporto tra Creta e Sardegna: contatti antichi, miti condivisi, Dedalo come figura di passaggio, ipotesi storiche e suggestioni simboliche ricorrenti negli appunti del mese[^1].
+> [!NOTE]
+> Il viaggio ha riacceso anche il tema del rapporto tra Creta e Sardegna: contatti antichi, miti condivisi, Dedalo come figura di passaggio, ipotesi > > > storiche e suggestioni simboliche ricorrenti negli appunti del mese[^1].
 
 ---
 
