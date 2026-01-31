@@ -98,4 +98,4 @@ Notizie particolari e marginali:
 - **Tonno rosso da record**: dimensioni, valore economico, simbolo di rarità ed eccesso.
 
 # Note
-[^1] Vedi il pdf
+[^1]: Vedi il pdf
