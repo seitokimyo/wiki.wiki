@@ -7,7 +7,7 @@
 
 ## Viaggio: Creta
 
-Il viaggio a Creta, in particolare a Heraklion, ha funzionato come uno dei poli del mese.
+Il viaggio a Creta, in particolare a Heraklion, è stato uno dei poli del mese.
 
 La visita al Museo Archeologico di Heraklion ha riattivato un patrimonio studiato fin dall’infanzia: la civiltà minoica e micenea, i suoi affreschi, gli oggetti rituali, l’idea di una cultura avanzata e insieme enigmatica. Più che una scoperta, un ritorno carico di nuovi significati.
 
