@@ -1,5 +1,3 @@
-# Gennaio 2026
-
 **Be curious, not judgmental**  
 *(Gennaio 2026)*
 
