@@ -48,7 +48,7 @@ Avvio di un progetto di esplorazione della [letteratura postmoderna](https://it.
 - Solenoide – Mircea Cărtărescu
 - Opere di David Foster Wallace
 - Europe Central – William T. Vollmann
-- La via dei canti – Bruce Chatwin
+- Canti del caos - Antonio Moresco
 
 Più che una lista, un territorio narrativo da attraversare: strutture complesse, digressioni, sistemi-mondo.
 
