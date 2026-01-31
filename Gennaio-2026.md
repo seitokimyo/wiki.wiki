@@ -9,9 +9,9 @@
 
 Il viaggio a Creta, in particolare a [Heraklion](https://it.wikipedia.org/wiki/Candia), è stato uno dei poli del mese.
 
-La visita al Museo Archeologico di Heraklion ha riattivato un patrimonio studiato fin dall’infanzia: la civiltà minoica e micenea, i suoi affreschi, gli oggetti rituali, l’idea di una cultura avanzata e insieme enigmatica. Più che una scoperta, un ritorno carico di nuovi significati.
+La visita al [Museo Archeologico di Heraklion](https://it.wikipedia.org/wiki/Museo_archeologico_di_Candia) ha riattivato un patrimonio studiato fin dall’infanzia: la civiltà minoica e micenea, i suoi affreschi, gli oggetti rituali, l’idea di una cultura avanzata e insieme enigmatica. Più che una scoperta, un ritorno carico di nuovi significati.
 
-Accanto all’archeologia, la cucina greca è stata una conferma e una variazione: yogurt, pesce, carne, insalate. Una matrice mediterranea molto vicina a quella sarda, ma con una speziatura diversa, forse anche come eco dei passaggi storici arabi sull’isola. Moussaka, dolci, semplicità apparente e stratificazioni profonde.
+Accanto all’archeologia, la [cucina greca](https://it.wikipedia.org/wiki/Cucina_greca) è stata una conferma e una variazione: yogurt, pesce, carne, insalate. Una matrice mediterranea molto vicina a quella sarda, ma con una speziatura diversa, forse anche come eco dei passaggi storici arabi sull’isola. Moussaka, dolci, semplicità apparente e stratificazioni profonde.
 
 Il viaggio ha riacceso anche il tema del rapporto tra Creta e Sardegna: contatti antichi, miti condivisi, Dedalo come figura di passaggio, ipotesi storiche e suggestioni simboliche ricorrenti negli appunti del mese.
 
@@ -43,7 +43,7 @@ Romanzo radicale e perturbante. Il corpo come luogo di conflitto, il rifiuto com
 
 ## Letture in corso e progetti di lettura
 
-Avvio di un progetto di esplorazione della letteratura postmoderna:
+Avvio di un progetto di esplorazione della [letteratura postmoderna](https://it.wikipedia.org/wiki/Letteratura_postmoderna):
 
 - L’arcobaleno della gravità – Thomas Pynchon
 - Solenoide – Mircea Cărtărescu
