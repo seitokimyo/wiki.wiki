@@ -3,7 +3,7 @@
 
 ---
 
-## Viaggio: Creta
+# Viaggio: Creta
 
 Il viaggio a Creta, in particolare a [Heraklion](https://it.wikipedia.org/wiki/Candia), è stato uno dei poli del mese.
 
@@ -23,17 +23,17 @@ Il labirinto si impone come figura centrale: architettonica, mitologica, psichic
 
 ---
 
-## Letture concluse
+# Letture concluse
 
-### Il racconto del labirinto
+## Il racconto del labirinto
 
 Testo-soglia del mese. Mito, archeologia, simbolismo e psicologia si intrecciano. Il labirinto come forma del pensiero e dell’esperienza.
 
-### Jhumpa Lahiri – Dove mi trovo
+## Jhumpa Lahiri – Dove mi trovo
 
 Romanzo breve e frammentario, costruito come una mappa interiore. Non un saggio, ma una sequenza di osservazioni, passeggiate e soste. Il tema dell’abitare – una città, una lingua, se stessi – si lega alla scelta dell’italiano come lingua di scrittura. Il libro dialoga con il tema degli scrittori di seconda generazione e delle identità linguistiche ibride, senza mai assumere una forma programmatica.
 
-### Han Kang – La vegetariana
+## Han Kang – La vegetariana
 
 Romanzo radicale e perturbante. Il corpo come luogo di conflitto, il rifiuto come gesto assoluto, la violenza che nasce dal tentativo di normalizzare ciò che devia. Una lettura che agisce più sul piano emotivo che concettuale.
 
@@ -65,19 +65,19 @@ Lettura impegnativa, ancora in corso. Le riflessioni si intrecciano con altri te
 
 ---
 
-## Film
+# Film
 
 Mese di ricerca più che di visione. Film cercati e non trovati, titoli rari o difficili da reperire. Il cinema come oggetto di desiderio e di attesa.
 
 ---
 
-## Musica
+# Musica
 
-### Musica colta
+## Musica colta
 
 Ascolti orientati al minimalismo: ripetizione, variazione minima, attenzione al tempo e al silenzio.
 
-### Musica pop / trash
+## Musica pop / trash
 
 Playlist del mese:
 
@@ -90,7 +90,7 @@ Convivenza senza gerarchie tra ascolti alti e bassi.
 
 ---
 
-## Cose imparate a gennaio
+# Cose imparate a gennaio
 
 Notizie particolari e marginali:
 
