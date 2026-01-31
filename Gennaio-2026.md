@@ -23,7 +23,7 @@ Accanto all’archeologia, la [cucina greca](https://it.wikipedia.org/wiki/Cucin
 
 La lettura de *Il racconto del labirinto* ha accompagnato il viaggio e ne è diventata il controcanto teorico. I miti cretesi – Zeus, Minosse, il Minotauro, Teseo, Arianna, Dedalo – emergono come un sistema simbolico più che come semplice repertorio narrativo.
 
-![copertina](https://www.einaudi.it/content/uploads/2024/09/978880626516HIG.JPG)
+![copertina](https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1725325727i/218411436.jpg)
 
 Il labirinto si impone come figura centrale: architettonica, mitologica, psichica. Non solo luogo di prigionia, ma dispositivo di conoscenza. In questo quadro nasce anche una riflessione sul rapporto tra il labirinto miceneo e il Panopticon di Foucault: due strutture opposte ma comunicanti, una fondata sullo smarrimento, l’altra sul controllo e sulla visibilità totale.
 
